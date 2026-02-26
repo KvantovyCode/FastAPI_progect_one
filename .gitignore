@@ -1,0 +1,13 @@
+# Virtual enviroment
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# Python cache
+_pycache_
+*.рус
+
+# Env files
+.env
